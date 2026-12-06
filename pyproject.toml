@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-rocm-robust-autotune"
+description = "Fixes TorchInductor max-autotune timing on ROCm Windows and coordinate-descent FX graph cache misses. No nodes."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/qweqweewqe7-create/comfyui-rocm-robust-autotune"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ROCm Robust Autotune"
+Icon = ""
